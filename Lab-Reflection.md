@@ -9,7 +9,7 @@
 
 ## Overall, this project strengthened my understanding of collaborative requirement management and how to use GitHub as a tool to facilitate efficient teamwork and clear documentation.
 
-# Challenges faced using GitHub as a requirement tool?
+# 2. Challenges faced using GitHub as a requirement tool?
 ## While GitHub offers several features that support collaborative development, using it specifically for managing requirements also presented some challenges:
 ## 1. Limited Rich Formatting: Although Markdown is supported, formatting complex requirement documents (like tables, diagrams, or detailed user flows) can be limited compared to using tools like Confluence, Notion, or requirement management software.
 ## 2. Lack of Standardization: Team members may have different styles when writing issues or documenting requirements. Without a clear format or template, requirements can become inconsistent or vague.
